@@ -1,1 +1,17 @@
-readme
+Spider Trade
+
+Download setup.bat and run it:
+
+https://raw.githubusercontent.com/autolistsweb/spider-trade/main/setup.bat
+
+It downloads the finished Gold, Oil, and Currency desks and installs them.
+
+- Gold: http://127.0.0.1:8080/
+- Oil: http://127.0.0.1:8082/
+- Currencies: http://127.0.0.1:8084/
+
+Each market also has its own installer:
+
+https://raw.githubusercontent.com/autolistsweb/grok-gold/main/setup.bat
+https://raw.githubusercontent.com/autolistsweb/grok-oil/main/setup.bat
+https://raw.githubusercontent.com/autolistsweb/grok-currency/main/setup.bat
