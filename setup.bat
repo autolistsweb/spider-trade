@@ -145,7 +145,7 @@ if errorlevel 1 (
   goto wait
 )
 :open
-start "" http://127.0.0.1:__PORT__/
+start "Spider Trade __TITLE__" powershell -NoProfile -STA -ExecutionPolicy Bypass -File "__APP__\public\bridge\desk-window.ps1"
 '@
   $startBody = $startBody.Replace("__APP__", $App).Replace("__NODE__", $nodeLine).Replace("__TITLE__", $title).Replace("__PORT__", $port)
   Set-Content -LiteralPath $start -Value $startBody -Encoding ASCII
